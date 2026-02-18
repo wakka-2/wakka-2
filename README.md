@@ -81,8 +81,8 @@ I'm a passionate software engineer with 6+ years of experience building mobile a
 
 ## 📊 GitHub Stats
 
-![Aiman's GitHub Stats](https://github-readme-stats.vercel.app/api?username=wakka-2&show_icons=true&theme=dark&hide_border=true)
-![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=wakka-2&layout=compact&theme=dark&hide_border=true)
+![Aiman's GitHub Stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=wakka-2&show_icons=true&theme=dark&hide_border=true)
+![Top Languages](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=wakka-2&layout=compact&theme=dark&hide_border=true)
 
 ---
 
