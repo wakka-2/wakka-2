@@ -1,4 +1,4 @@
-# Hi, I'm Aiman Qaid 👋
+h# Hi, I'm Aiman Qaid 👋
 
 ### Full-Stack Developer | Berlin, Germany 🇩🇪
 
@@ -81,8 +81,8 @@ I'm a passionate software engineer with 6+ years of experience building mobile a
 
 ## 📊 GitHub Stats
 
-![Aiman's GitHub Stats](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=wakka-2&show_icons=true&theme=dark&hide_border=true)
-![Top Languages](https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=wakka-2&layout=compact&theme=dark&hide_border=true)
+![Aiman's GitHub Stats](https://streak-stats.demolab.com?user=wakka-2&theme=dark&hide_border=true)
+![Top Languages](https://github-readme-stats.vercel.app/api/top-langs/?username=wakka-2&layout=compact&theme=dark&hide_border=true&cache_seconds=1800)
 
 ---
 
